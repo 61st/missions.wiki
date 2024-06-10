@@ -10,7 +10,7 @@ The functions are applied manually via Eden or can be spawned using a Zeus Modul
 ```
 
 ## Syntax
-Syntax: `[this, 1] call cScripts_fnc_[TYPE];`
+Syntax: `[this, 1] call YMF_fnc_[TYPE];`
 
 ### Parameters:
 ```
