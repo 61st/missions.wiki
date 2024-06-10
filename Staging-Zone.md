@@ -19,4 +19,19 @@ This function can be declared in `init.sqf` if you declare a VariableName of the
 
 You can also place down a marker and name it YMF_staging_zone (number suffix `_123` does also work). This will automatically get a zone of 60 meters around them.
 
+## Zeus
+### Disable/Enable all staging zones
+Zeus can via a module disable access to all staging zones.
 
+### Enable staging everywere
+It is possible as Zeus to enable staging zones for all or targeted soldier using code execution.
+
+Global execution will enable the staging zones for all player JIP players will not be effected.
+```
+cScripts_Staging_ZoneStatus = true;
+cScripts_Staging_ZoneStatus = false;
+```
+
+## Mission settings
+### Disable staging system
+It is possible to disable staging system in the mission settings under the staging category.
