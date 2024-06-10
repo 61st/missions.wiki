@@ -1,3 +1,6 @@
+# format: {"Group Name",{"Group","Roles","Matching","Role","Configs"},"Conditions for the group to be shown"}
+
+
 ```SQF
 class Dynamic_Groups { //format: {"Group Name",{"Roles"},"Conditions for the group to be shown"}
 	faction_name = "61st";
