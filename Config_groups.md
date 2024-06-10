@@ -2,7 +2,8 @@
 
 **Group Name:** The Squad Name that Will show in the group menu
 **Roles:** list of roles that are available in the squad, the role name needs to match the class name in the role config
-**Conditions:** rule to apply to the group, example `"count playableUnits > 12"` = there has to be more than 12 players on the server for this group to be available 
+**Conditions:** rule to apply to the group, 
+> example `"count playableUnits > 12"` = there has to be more than 12 players on the server for this group to be available 
 
 ```SQF
 class Dynamic_Groups {}
