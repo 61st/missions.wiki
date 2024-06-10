@@ -1,8 +1,8 @@
-** format: `{"Group Name",{"Group","Roles","Matching","Role","Configs"},"Conditions for the group to be shown"}`**
+**format:** `{"Group Name",{"Roles"},"Conditions for the group to be shown"`
 
 
 ```SQF
-class Dynamic_Groups { //format: {"Group Name",{"Roles"},"Conditions for the group to be shown"}
+class Dynamic_Groups {}
 	faction_name = "61st";
 	group_setup[] = {
 		// {"Outlaw HQ",{"officerpl","ncoplsgt","jfire","engineer","medic","mark"},"true"},
