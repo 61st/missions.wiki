@@ -29,7 +29,7 @@ needs to be all lowercase
 * 0 = uses map assets and nothing else
 * 1 = simple base
 * 2 = Nicer base
-* 3 = how can we afford this base again
+* 3 = children when hungry to pay for this base 
 
 &nbsp;
 &nbsp;
