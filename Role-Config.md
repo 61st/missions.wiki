@@ -20,8 +20,8 @@ class roleClassname { //this class is used when defining which roles are in what
         {"draWhitelisted",TRUE,TRUE}, // variable to access Drongo air and arty if used
         {"ace_medical_medicClass",2,true}, //Medical trait, 1=medic, 2= DR
         {"ace_isEngineer",2,true}, //Engineer trait, 1=Engineer, 2=Advance Engineer
-        {"TFAR_freq_sr",{"500","71","72","73","74","75","76","70"},true}, // TFAR Short Range Frequencies 
-        {"YMF_teamcolor", "YELLOW", true} // Team color
+        {"TFAR_freq_sr",{"500","71","72","73","74","75","76","70"},true}, // [REQUIRED] TFAR Short Range Frequencies 
+        {"YMF_teamcolor", "YELLOW", true} // [REQUIRED] Team color
     };
 
     icon = "a3\ui_f\data\map\vehicleicons\iconMan_ca.paa"; //this icon is shown on the menu when picking a role
