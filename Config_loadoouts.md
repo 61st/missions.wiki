@@ -39,3 +39,14 @@
 ]],
 
 ```
+
+
+```
+ * Arguments:
+ * 0: Module Position <ARRAY> (Default: [0.0,0.0,0.0])
+ * 1: Crate Type <STRING> (Default: "crate_resupply_general")
+ *
+ * Example:
+ * [[0.0,0.0,0.0],"crate_resupply_general"] call YMF_fnc_doSupplyCrate;
+ * [[0.0,0.0,0.0],"crate_medicalAtlas"] call YMF_fnc_doSupplyCrate;
+```
