@@ -33,8 +33,8 @@
 &nbsp;
 
 ### Example
-`tfww_ftx_fd0_mycoolftx.altis`<br>
-would mean, this is an ftx map with furniture, the map is populated, and no base was built <br>   
+`tfww_ftx_ft0_mycoolftx.altis`<br>
+would mean, this is an ftx map with furniture, and no base was built <br>   
 <br>
 `tfww_ftx_0_mycoolftx.altis`<br>
 would mean, this is an ftx map and no base was built <br>   
