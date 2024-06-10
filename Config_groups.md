@@ -1,4 +1,4 @@
-# format: {"Group Name",{"Group","Roles","Matching","Role","Configs"},"Conditions for the group to be shown"}
+** format: `{"Group Name",{"Group","Roles","Matching","Role","Configs"},"Conditions for the group to be shown"}`**
 
 
 ```SQF
