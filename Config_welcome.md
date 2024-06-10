@@ -1,4 +1,5 @@
 This text is the same as a briefing, there is a helper in 3den advance
+
 [BI briefing ](https://community.bistudio.com/wiki/Briefing.html#See_Also) 
 
 [Formatting Help](https://community.bohemia.net/wiki/Bohemia_Interactive_Community:Formatting)
