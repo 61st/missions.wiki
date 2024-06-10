@@ -5,6 +5,7 @@ There is an easy to edit mission framework that works in conjunction with the cu
 
 
 The only files that need or should be edited to customize a mission are in the config folder:
+![](https://github.com/61st/missions/blob/main/data/wiki/2024-06-04_10-59-14.jpg?raw=true)
 
 * `Config_admins.hpp` = list of steam ids used to access server admin and debug functions
 * `Config_groups.hpp` = ORBAT configuration 
