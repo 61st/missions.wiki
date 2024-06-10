@@ -1,5 +1,7 @@
 **format:** `{"Group Name",{"Roles"},"Conditions for the group to be shown"`
 
+**Group Name:** The Squad Name that Will show in the group menu
+
 
 ```SQF
 class Dynamic_Groups {}
