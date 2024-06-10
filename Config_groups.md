@@ -5,6 +5,7 @@
 **Conditions:** rule to apply to the group, 
 > example `"count playableUnits > 12"` = there has to be more than 12 players on the server for this group to be available 
 
+> `//` is a commit out, any code after `//` for that line will not run
 ```SQF
 class Dynamic_Groups {}
 	faction_name = "61st";
