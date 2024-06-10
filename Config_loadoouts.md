@@ -1,3 +1,8 @@
+`["CRATE NAME", [Array of items]]`
+
+**Crate Name =** the name of the crate, no spaces
+**Array of Items =** [Class Name, amount], 0 = unlimited
+
 ```SQF
 ["crate_medical", [
     ["Attachable_Helistretcher",1],
