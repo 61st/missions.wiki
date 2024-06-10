@@ -1,4 +1,4 @@
-The logistical crates have several functions built to give players in the field a quick way to resupply and give logistical people an easier way to move equipment around. When the system is applied the crate will get the sprayed CAV insignia.
+The logistical crates have several functions built to give players in the field a quick way to resupply and give logistical people an easier way to move equipment around. When the system is applied the crate will get the sprayed 61st insignia.
 
 The functions are applied manually via Eden or can be spawned using a Zeus Module. Only the supply crate is available as a module.
 
