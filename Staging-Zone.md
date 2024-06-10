@@ -1,6 +1,7 @@
 ## Make a staging zone
 The staging zone is automatically created around all `respawn_west` (number suffix `_123 `also work) markers. They cover 60 meters around the marker. You can also manually declare a zone using the magic marker name `YMF_staging_zone` (see below) or by using the following function:
 
+> Invisible roads works well
 ```
 /* Arguments:
  * 0: Zone <OBJECT/STRING/ARRAY>
