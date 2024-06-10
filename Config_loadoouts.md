@@ -1,4 +1,4 @@
-///SQF
+```SQF
 ["crate_medical", [
     ["Attachable_Helistretcher",1],
     ["ACE_surgicalKit",2],
@@ -31,4 +31,5 @@
     ["ACE_SpraypaintBlue",1],
     ["ACE_SpraypaintRed",1]
 ]],
+
 ```
