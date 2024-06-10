@@ -50,3 +50,9 @@ Example:
 [[0.0,0.0,0.0],"crate_resupply_general"] call YMF_fnc_doSupplyCrate;
 [[0.0,0.0,0.0],"crate_medicalAtlas"] call YMF_fnc_doSupplyCrate;
 ```
+
+
+## ## Required
+``'crate_resupply_general',``
+``'crate_medical', ``
+``'crate_medicalInfantry'``
