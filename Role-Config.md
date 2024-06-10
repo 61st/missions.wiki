@@ -31,7 +31,8 @@ class roleClassname { //this class is used when defining which roles are in what
 
     icon = "a3\ui_f\data\map\vehicleicons\iconMan_ca.paa"; //this icon is shown on the menu when picking a role
 
-    // https://community.bistudio.com/wiki/Unit_Loadout_Array but with {}'s not []'s, (you can export from ace arsenal, then replace the []’s with {}’s)
+    // https://community.bistudio.com/wiki/Unit_Loadout_Array but with {}'s not []'s, 
+    // you can export from ace arsenal, then replace the []’s with {}’s
     defaultLoadout[] = { 
         {"arifle_SDAR_F","","","",{"20Rnd_556x45_UW_mag",20},{},""},{},{"hgun_P07_snds_F","muzzle_snds_L","","",{"16Rnd_9x21_Mag",16},{},""},
         {"U_B_Wetsuit",{{"FirstAidKit",1},{"30Rnd_556x45_Stanag_red",3,30},{"20Rnd_556x45_UW_mag",2,20},{"16Rnd_9x21_Mag",2,16},{"SmokeShellBlue",2,1},
