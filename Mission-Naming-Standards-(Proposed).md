@@ -1,11 +1,14 @@
 ## FIle (what  you save it as)
-`TFWW_[mission type]_[options]_[name].map`
+`lxim_[mission type]_[options]_[name].map`
+needs to be all lowercase
 
 **Mission types**
 | Code| Description |
 | ----------- | ----------- |
 | train|Training Map|
 | ftx |FTX Map|
+| fun |FUN Map|
+| side  |Side Map|
 | dep |Deployment / Operation map |
 
 &nbsp;
@@ -33,7 +36,7 @@
 &nbsp;
 
 ### Example
-`tfww_ftx_ft0_mycoolftx.altis`<br>
+`lxim_ftx_ft0_mycoolftx.altis`<br>
 would mean, this is an ftx map with furniture, and no base was built <br>   
 <br>
 `tfww_ftx_0_mycoolftx.altis`<br>
