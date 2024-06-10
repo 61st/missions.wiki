@@ -52,7 +52,7 @@ Example:
 ```
 
 
-## ## Required
+## Required
 ``'crate_resupply_general',``
 ``'crate_medical', ``
 ``'crate_medicalInfantry'``
