@@ -13,7 +13,9 @@ class roleClassname { //this class is used when defining which roles are in what
         {"Medic",true} // vanilla traits will not set ace abilities, but are required 
     };
     
-    customVariables[] = { //these variables are set on the player object once the role is taken in format {"variable",value,global}
+    //these variables are set on the player object once the role is taken in format {"variable",value,global}
+    //you only need to add the ones that apply, Example, if a role is not a medic then it does not need ace_medical_medicClass
+    customVariables[] = { 
         {"YMF_iscom", true, true}, // variable to access Simplex 
         {"draWhitelisted",TRUE,TRUE}, // variable to access Drongo air and arty if used
         {"ace_medical_medicClass",2,true}, //Medical trait, 1=medic, 2= DR
@@ -43,7 +45,7 @@ class roleClassname { //this class is used when defining which roles are in what
     arsenalItems[] = { //any item not covered by other categories that will be in the arsenal specific to this role
         "U_B_survival_uniform", "U_B_Wetsuit", "V_RebreatherB", "G_B_Diving"
     };
-    
+
     arsenalBackpacks[] = {}; //backpacks that will be in the arsenal specific to this role    
 };
 ```
