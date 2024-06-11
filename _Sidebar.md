@@ -24,3 +24,4 @@
 
 ### Simplex
 * [Setup](https://github.com/61st/missions/wiki/Simplex-Setup)
+* [Logistics](https://github.com/61st/missions/wiki/Simplex-Logistics)
