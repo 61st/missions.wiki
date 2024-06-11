@@ -21,3 +21,6 @@
 * [Staging-Zone](https://github.com/61st/missions/wiki/Staging-Zone)
 * [Vehicle-Settings-and-Functions](https://github.com/61st/missions/wiki/Vehicle-Settings-and-Functions)
 * [Logistical-Crates](https://github.com/61st/missions/wiki/Logistical-Crates)
+
+### Simplex
+[Setup](https://github.com/61st/missions/wiki/Simplex-Setup)
