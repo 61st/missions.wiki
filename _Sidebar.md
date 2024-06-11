@@ -6,6 +6,9 @@
 ### Download Missions
 * [How too Download](https://github.com/61st/missions/wiki/Download-Missions)
 
+## Must Haves
+* [Modules](https://github.com/61st/missions/wiki/Must-Have-Modules)
+
 ### Configs
 * [Config_Admins](https://github.com/61st/missions/wiki/Config_admins)
 * [Config_groups](https://github.com/61st/missions/wiki/Config_groups)
