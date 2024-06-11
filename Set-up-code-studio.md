@@ -4,3 +4,4 @@ It's recommended to use [Visual Studio Code](https://github.com/task-force-war-w
 * [EditorConfig](https://marketplace.visualstudio.com/items?itemName=EditorConfig.EditorConfig)
 * [SQFLint](https://marketplace.visualstudio.com/items?itemName=skacekachna.sqflint)
 * [SQF Langauge](https://marketplace.visualstudio.com/items?itemName=Armitxes.sqf)
+* [Hemtt](https://marketplace.visualstudio.com/items?itemName=BrettMayson.hemtt)
