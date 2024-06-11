@@ -10,3 +10,6 @@ Currently, the physical services are Artillery and Transport. The virtual servic
 Virtual modules can also be synced to vehicles in the editor to inherit their class name and any other relevant data (like weapon pylons). You may delete the synced vehicle afterwards and the data will persist in the module attributes.
 
 In Zeus, placing the modules on valid vehicles will use them as physical supports or reference their data for virtual providers.
+
+## Advance
+![](https://github.com/61st/missions/blob/main/data/wiki/20240611171624_1.jpg?raw=true)
