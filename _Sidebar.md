@@ -13,6 +13,9 @@
 * [Config_pylons](https://github.com/61st/missions/wiki/Config_pylons)
 * [Config_welcome](https://github.com/61st/missions/wiki/Config_welcome)
 
+### ZEUS
+* [Zeus-Modules](https://github.com/61st/missions/wiki/Zeus-Modules)
+
 ### Framework
 * [Role-Config](https://github.com/61st/missions/wiki/Role-Config)
 * [Staging-Zone](https://github.com/61st/missions/wiki/Staging-Zone)
