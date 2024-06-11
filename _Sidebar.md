@@ -23,4 +23,4 @@
 * [Logistical-Crates](https://github.com/61st/missions/wiki/Logistical-Crates)
 
 ### Simplex
-[Setup](https://github.com/61st/missions/wiki/Simplex-Setup)
+* [Setup](https://github.com/61st/missions/wiki/Simplex-Setup)
