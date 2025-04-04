@@ -1,1 +1,0 @@
-![](https://github.com/61st/missions/blob/main/data/wiki/20240611173717_1.jpg?raw=true)
